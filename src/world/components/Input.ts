@@ -9,7 +9,8 @@ type InputAction =
     | 'move_left'
     | 'move_right'
     | 'dash'
-    | 'primary_fire';
+    | 'primary_fire'
+    | 'open_pause_menu';
 
 export default class Input extends Component {
     // Position de la souris DANS L'ECRAN = aka bounding box, PAS DANS LE MONDE

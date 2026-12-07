@@ -16,5 +16,8 @@ export default function inputSystem(world: World) {
 
         // TODO - Gérer la MS différemment
         physics.forces.push(moveDirection.scale(100));
+
+        if (input.isActionDown('open_pause_menu')) {
+        }
     }
 }
